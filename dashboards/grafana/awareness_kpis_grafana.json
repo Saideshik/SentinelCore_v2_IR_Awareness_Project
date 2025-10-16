@@ -1,0 +1,32 @@
+{
+  "title": "Security Awareness KPIs",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Phishing Click Rate (%)",
+      "targets": [
+        {
+          "expr": "sum(clicked)/sum(sent) * 100"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Time to Report (minutes)",
+      "targets": [
+        {
+          "expr": "avg(report_time_minutes)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Top Clicked Themes",
+      "targets": [
+        {
+          "expr": "topk(5, by (theme) (clicks))"
+        }
+      ]
+    }
+  ]
+}

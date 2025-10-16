@@ -1,0 +1,5 @@
+<decoders>
+  <decoder name="powershell-encoded">
+    <regex>.*EncodedCommand.*</regex>
+  </decoder>
+</decoders>

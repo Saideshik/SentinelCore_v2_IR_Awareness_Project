@@ -1,0 +1,11 @@
+{
+  "name": "SentinelCore Awareness Campaign",
+  "template": "Password Reset Required",
+  "url": "http://landing.example.com",
+  "smtp": "smtp_profile_name",
+  "groups": [
+    "Engineering",
+    "Finance"
+  ],
+  "launch_date": "2026-01-10"
+}

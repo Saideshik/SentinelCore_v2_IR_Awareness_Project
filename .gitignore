@@ -1,0 +1,20 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Logs & data
+*.log
+data/**/*.pcap
+data/**/*.evtx
+data/**/*.zip
+*.pbix
+
+# Node/JS (if used)
+node_modules/

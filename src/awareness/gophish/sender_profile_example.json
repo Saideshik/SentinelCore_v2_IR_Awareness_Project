@@ -1,0 +1,7 @@
+{
+  "name": "IT Support",
+  "from_address": "it-support@example.com",
+  "host": "smtp.example.com",
+  "username": "it-support",
+  "password": "CHANGE_ME"
+}

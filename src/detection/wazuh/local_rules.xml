@@ -1,0 +1,7 @@
+<group name="local,sysmon,powershell">
+  <rule id="100100" level="10">
+    <if_sid>61603</if_sid>
+    <match>EncodedCommand</match>
+    <description>Suspicious PowerShell encoding detected</description>
+  </rule>
+</group>

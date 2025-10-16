@@ -1,0 +1,2 @@
+time,host,user,event,detail
+2025-10-10T12:00:00Z,WIN10-USER01,jdoe,login_failed,src=203.0.113.10

@@ -1,0 +1,5 @@
+| tstats summariesonly=f count from datamodel=Authentication by _time, Authentication.user, Authentication.src, Authentication.action span=1h
+| timechart span=1h count by Authentication.user
+| anomalydetection action=summary
+| eval alert="Unusual Login Time Detected"
+| table _time alert

@@ -1,0 +1,5 @@
+index=windows sourcetype=XmlWinEventLog:Microsoft-Windows-Sysmon/Operational (EventCode=1 OR EventID=1)
+| search Image="*powershell.exe" (CommandLine="*Base64*" OR CommandLine="*EncodedCommand*")
+| stats count min(_time) as first_seen max(_time) as last_seen by host, user, Image, CommandLine
+| eval alert="Suspicious PowerShell with encoding"
+| table first_seen last_seen host user Image CommandLine count alert

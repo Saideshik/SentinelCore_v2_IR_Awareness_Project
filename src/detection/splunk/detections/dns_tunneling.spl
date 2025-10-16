@@ -1,0 +1,5 @@
+index=network sourcetype=zeek:dns OR sourcetype=suricata:dns
+| stats count avg(query_length) as avg_len by query
+| where avg_len > 50 AND count > 100
+| eval alert="Possible DNS Tunneling"
+| table query count avg_len alert

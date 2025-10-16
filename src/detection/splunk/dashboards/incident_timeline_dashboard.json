@@ -1,0 +1,13 @@
+{
+  "title": "Incident Timeline",
+  "visualizations": [
+    {
+      "type": "timechart",
+      "query": "index=* tag=authentication | timechart span=1h count by user"
+    },
+    {
+      "type": "table",
+      "query": "search index=* alert=* | table _time host user alert"
+    }
+  ]
+}

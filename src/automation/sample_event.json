@@ -1,0 +1,13 @@
+{
+  "source": "splunk/webhook",
+  "alert": {
+    "name": "Credential Spray Detected",
+    "severity": "high",
+    "host": "WIN10-USER01",
+    "user": "jdoe",
+    "ioc": [
+      "203.0.113.10",
+      "malicious.example.com"
+    ]
+  }
+}
